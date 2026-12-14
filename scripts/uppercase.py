@@ -1,0 +1,1 @@
+print("atomic commit".upper())
